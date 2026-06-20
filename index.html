@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<title>Mesaje 1–18 ani</title>
+
+<style>
+body {
+  font-family: Arial;
+  text-align: center;
+  background: linear-gradient(to right, #ffe6f0, #e6f7ff);
+  margin: 0;
+  padding: 30px;
+}
+
+h1 {
+  color: #333;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+button {
+  width: 60px;
+  height: 60px;
+  margin: 5px;
+  border-radius: 50%;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  background: #ff7aa2;
+  color: white;
+}
+
+button:hover {
+  background: #ff4d88;
+}
+
+#message {
+  margin-top: 40px;
+  font-size: 22px;
+  color: #222;
+  min-height: 60px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>❤️ Apasă pe număr pentru mesaj! P.S: ESTI O PERSOANA DEOSEBITA!DOMNUL SA TE BINECUVINTEZE IN TOATE!LOVEEEE YOUUU ❤️</h1>
+
+<div class="buttons">
+  <button onclick="showMessage(1)">1</button>
+  <button onclick="showMessage(2)">2</button>
+  <button onclick="showMessage(3)">3</button>
+  <button onclick="showMessage(4)">4</button>
+  <button onclick="showMessage(5)">5</button>
+  <button onclick="showMessage(6)">6</button>
+  <button onclick="showMessage(7)">7</button>
+  <button onclick="showMessage(8)">8</button>
+  <button onclick="showMessage(9)">9</button>
+  <button onclick="showMessage(10)">10</button>
+  <button onclick="showMessage(11)">11</button>
+  <button onclick="showMessage(12)">12</button>
+  <button onclick="showMessage(13)">13</button>
+  <button onclick="showMessage(14)">14</button>
+  <button onclick="showMessage(15)">15</button>
+  <button onclick="showMessage(16)">16</button>
+  <button onclick="showMessage(17)">17</button>
+  <button onclick="showMessage(18)">18</button>
+</div>
+
+<div id="message">Apasă o vârstă 💫</div>
+
+<script>
+function showMessage(age) {
+
+let messages = {
+1: "Ieremia 29:11-Căci Eu ştiu gândurile pe care le am cu privire la voi, zice Domnul, gânduri de pace, şi nu de nenorocire, ca să vă dau un viitor şi o nădejde.❤️",
+2: "Psalmul 139:14-Te laud că sunt o făptură aşa de minunată. Minunate sunt lucrările Tale şi ce bine vede sufletul meu lucrul acesta!🌟",
+3: "Proverbe 3:5-Încrede-te în Domnul din toată inima ta și nu te bizui pe înțelepciunea ta!😊",
+4: "Isaia 41:10-nu te teme, căci Eu sunt cu tine; nu te uita cu îngrijorare, căci Eu sunt Dumnezeul tău; Eu te întăresc, tot Eu îţi vin în ajutor. Eu te sprijin cu dreapta Mea biruitoare.💖",
+5: "Psalmul 23:1–Domnul este Păstorul meu: nu voi duce lipsă de nimic.🌈",
+6: "Romani 8:28-De altă parte, ştim că toate lucrurile lucrează împreună spre binele celor ce iubesc pe Dumnezeu, şi anume spre binele celor ce sunt chemaţi după planul Său.✨",
+7: "Psalmul 46:1-Dumnezeu este adăpostul şi sprijinul nostru, un ajutor** care nu lipseşte niciodată în nevoi.🌸",
+8: "Matei 5:14-Voi sunteţi lumina lumii. O cetate aşezată pe un munte nu poate să rămână ascunsă.💫",
+9: "1 Corinteni 16:14-Tot ce faceţi să fie făcut cu dragoste!💝",
+10: "Filipeni 4:13 – Pot totul în Hristos, care mă întărește.💪",
+11: "Psalmul 34:18 - Domnul este aproape de cei cu inima înfrântă și mântuiește pe cei cu duhul zdrobit.🌟",
+12: "Iosua 1:9-Nu ţi-am dat Eu oare porunca aceasta: ‘Întăreşte-te şi îmbărbătează-te’? Nu te înspăimânta şi nu te îngrozi, căci Domnul Dumnezeul tău este cu tine în tot ce vei face.❤️",
+13: "1 Petru 5:7-Şi aruncaţi asupra Lui toate* îngrijorările voastre, căci El Însuşi îngrijeşte de voi.✨",
+14: "Psalmul 37:4 - Domnul să-ți fie desfătarea și El îți va da tot ce-ți dorește inima.💖",
+15: "Efeseni 2:10-Căci noi suntem lucrarea Lui și am fost zidiți în Hristos Isus pentru faptele bune pe care le-a pregătit Dumnezeu mai dinainte ca să umblăm în ele.💪",
+16: "Psalmul 91:11-Căci El va porunci îngerilor Săi să te păzească în toate căile tale🌟",
+17: "Coloseni 3:14-Dar mai presus de toate acestea, îmbrăcaţi-vă cu dragostea, care este legătura† desăvârşirii.💫",
+18: "Psalmul 20:4-𝐒ă-ţ𝐢 𝐝𝐞𝐚 𝐜𝐞-ţ𝐢 𝐝𝐨𝐫𝐞ş𝐭𝐞 𝐢𝐧𝐢𝐦𝐚 ş𝐢 𝐬ă-ţ𝐢 î𝐦𝐩𝐥𝐢𝐧𝐞𝐚𝐬𝐜ă 𝐭𝐨𝐚𝐭𝐞 𝐩𝐥𝐚𝐧𝐮𝐫𝐢𝐥𝐞 𝐭𝐚𝐥𝐞!❤️"
+💫:"La mulți ani de 18 ani ❤️
+Sper să ai o zi frumoasă și un an la fel, cu lucruri bune și liniște în suflet. Nu știu exact cum o să fie drumul de acum înainte pentru tine, dar îți doresc să ai curaj, să nu te pierzi pe tine și să alegi ce te face cu adevărat bine.
+
+Să ai lângă tine oameni care te respectă și te apreciază așa cum ești. Și să nu uiți niciodată că meriți mai mult decât crezi uneori.
+
+Mă bucur sincer că te am ca prietenă și că am împărțit atâtea momente împreună. Pentru mine înseamnă mult. Îți doresc să fii fericită, să-ți găsești drumul tău și să mergi pe el în ritmul tău, fără grabă și fără frică."
+};
+
+document.getElementById("message").innerText = messages[age];
+
+}
+</script>
+
+</body>
+</html>
